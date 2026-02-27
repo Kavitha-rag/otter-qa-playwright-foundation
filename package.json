@@ -1,0 +1,17 @@
+{
+  "name": "otter-qa-playwright-foundation",
+  "version": "1.0.0",
+  "description": "Internal Playwright + TypeScript learning repository to enable QA engineers in test automation.",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}

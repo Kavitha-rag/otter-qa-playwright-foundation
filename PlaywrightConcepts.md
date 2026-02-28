@@ -1,9 +1,25 @@
 # otter-qa-playwright-foundation
 Internal Playwright + TypeScript learning repository to enable QA engineers in test automation.
 
-# Playwright Architecture
-# Playwright Project Structure
-#Playwright Core Concepts
+1# Playwright Architecture : /Playwright architecture.png
+
+2# Playwright Project Structure :
+
+        my-playwright-project
+        │
+        ├── tests/
+        │   ├── login.spec.ts
+        │
+        ├── pages/
+        │   ├── loginPage.ts
+        │
+        ├── fixtures/
+        ├── playwright.config.ts
+        ├── package.json
+        └── README.md
+
+        
+3# Playwright Core Concepts
 
     1️⃣ Locators & UI Interactions
     2️⃣ Auto-Waiting
@@ -35,7 +51,7 @@ await page.getByAltText('Company Logo').click();
 // getByTitle()
 await page.getByTitle('Settings').click();
 
-// getByTestId()
+// getByTestId() 
 await page.getByTestId('login-button').click();
 
 // locator() → CSS Selector

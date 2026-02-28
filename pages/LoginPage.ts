@@ -21,7 +21,7 @@ export class LoginPage {
   }
 
   async navigate() {
-    await this.page.goto('https://qa.otter.ai/login');
+    await this.page.goto('/login');
   }
 
   async clickOtherWaystoLogin() {
@@ -30,15 +30,20 @@ export class LoginPage {
   }
 
   async login(email: string, password: string) {
-    await expect(this.emailInput).toBeVisible();
+    //Wait for the email input to be visible
+    await expect(this.emailInput).toBeVisible({ timeout: 5000 });
     await this.emailInput.fill(email);
-    await this.signInButton.click();
-
-    await expect(this.passwordInput).toBeVisible();
+    console.log("email filled");
+    await this.signInButton.click();  
+    console.log("sign in button clicked");
+    //Wait for the password input to be visible
+    await expect(this.passwordInput).toBeVisible({ timeout: 10000 });
     await this.passwordInput.fill(password);
-    
-    await expect(this.nextButton).toBeVisible();
+    console.log("password filled");
+    //Wait for the next button to be visible
+    await expect(this.nextButton).toBeVisible({ timeout: 10000 });
     await this.nextButton.click();
+    console.log("next button clicked");
     //await expect(this.page).toHaveURL(/home|dashboard/);
   }
 }

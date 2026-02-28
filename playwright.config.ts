@@ -41,7 +41,11 @@ export default defineConfig({
       name: 'chromium',
       use: {
         ...devices['Desktop Chrome'],
-        headless: false,   // ✅ Run in headless mode
+        headless: process.env.CI ? true : false,
+        //slowMo: 500, // 500ms delay between actions
+        baseURL: process.env.QA_URL,
+
+// ✅ Run in headless mode
       },
     },
     // {

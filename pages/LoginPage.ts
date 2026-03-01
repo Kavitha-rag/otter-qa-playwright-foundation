@@ -31,17 +31,17 @@ export class LoginPage {
 
   async login(email: string, password: string) {
     //Wait for the email input to be visible
-    await expect(this.emailInput).toBeVisible({ timeout: 5000 });
+    await expect(this.emailInput).toBeVisible();
     await this.emailInput.fill(email);
     console.log("email filled");
     await this.signInButton.click();  
     console.log("sign in button clicked");
     //Wait for the password input to be visible
-    await expect(this.passwordInput).toBeVisible({ timeout: 10000 });
+    await expect(this.passwordInput).toBeVisible();
     await this.passwordInput.fill(password);
     console.log("password filled");
     //Wait for the next button to be visible
-    await expect(this.nextButton).toBeVisible({ timeout: 10000 });
+    await expect(this.nextButton).toBeVisible();
     await this.nextButton.click();
     console.log("next button clicked");
     //await expect(this.page).toHaveURL(/home|dashboard/);
